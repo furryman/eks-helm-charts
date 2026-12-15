@@ -1,7 +1,7 @@
 replicaCount: 1
 image:
   repository: furryman/fuhriman-website
-  tag: ga-2026.12.15-0352
+  tag: ga-2026.12.15-0359
   pullPolicy: Always
 service:
   type: ClusterIP
